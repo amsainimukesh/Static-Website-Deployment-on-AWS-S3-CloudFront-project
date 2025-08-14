@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Static Site on S3 + CloudFront</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>🚀 Deployed via GitHub Actions → S3 → CloudFront</h1>
+    <p>If you can read this on your CloudFront URL, the pipeline works!</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>What’s included</h2>
+      <ul>
+        <li>Static site (HTML/CSS)</li>
+        <li>GitHub Actions CI/CD</li>
+        <li>S3 sync + CloudFront cache invalidation</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year"></span> Your Name</p>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
